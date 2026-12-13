@@ -155,7 +155,7 @@
     f.querySelector('.s1').innerHTML = '<div class="flip"><div class="fa">' + carte(E, p, 'f') + '</div><div class="fb">' + carte(E, p, 'b') + '</div></div>';
     f.querySelector('.s2').innerHTML = '<div class="fy">' + flyer(E, p) + '</div>';
     f.querySelector('.s3').innerHTML = '<div class="sy">' + site(E, p) + '</div>';
-    f.querySelector('.s4').innerHTML = '<div class="fin"><div class="mini">' + marque(E, ST.v, p, true) + '</div><h3>' + esc(E.nom) + '</h3><p>Fait à Flize, pour Flize.</p><b>Votre site : 100 €</b></div>';
+    f.querySelector('.s4').innerHTML = '<div class="fin"><div class="mini">' + marque(E, ST.v, p, true) + '</div><h3>' + esc(E.nom) + '</h3><p>Fait à Flize, pour Flize.</p><b>Votre site : 299,90 €</b></div>';
     f.dataset.n = D.querySelector('#film .s0') ? '1' : '0';
     if (!f.dataset.on) { f.dataset.on = '1'; lire(0); }
   }
