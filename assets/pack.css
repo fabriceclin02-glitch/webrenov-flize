@@ -6,7 +6,7 @@ a{color:inherit}
 .wrap{width:min(1120px,100% - 32px);margin-inline:auto}
 header.top{position:sticky;top:0;z-index:20;background:rgba(251,248,243,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
-.brand{font:700 15px var(--f2);letter-spacing:.02em;text-decoration:none}
+.brand{font:700 15px var(--f2);letter-spacing:.02em;text-decoration:none;display:inline-flex;align-items:center;gap:10px}.brand img{border-radius:10px;flex:none;box-shadow:0 0 14px #22d3ee55}
 .brand small{display:block;font:600 11px var(--f2);color:var(--mut);letter-spacing:.14em;text-transform:uppercase}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:999px;background:var(--c1);color:#fff;font:700 15px var(--f2);text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px -8px var(--c1)}
